@@ -1,8 +1,7 @@
 const { createClient } = require("@supabase/supabase-js");
 
 const supabaseUrl = "https://lsppsvspgpifuirzxqic.supabase.co";
-const supabaseServiceKey =
-  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxzcHBzdnNwZ3BpZnVpcnp4cWljIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc0OTkxNzQzOSwiZXhwIjoyMDY1NDkzNDM5fQ.15UoyVZkOlLxxjNNc7h73jEKOOa8enUab7X1gkyQ_4E";
+const supabaseServiceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;;
 
 const supabase = createClient(supabaseUrl, supabaseServiceKey);
 

@@ -125,3 +125,7 @@ frontend/apply_schema_fix_draft.js
 # Netlify Local
 # ============================================
 .netlify/
+# Local env files
+.env.*
+!.env.example
+!.env.local.example
